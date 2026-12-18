@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+sqlalchemy>=2.0
+alembic
+psycopg[binary]
+pgvector
+python-dotenv
+pwdlib[argon2]
+PyJWT
+email-validator
+pytest
+httpx
+GitPython
+tree-sitter
+tree-sitter-language-pack<1.0
+openai
